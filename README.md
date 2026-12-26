@@ -150,3 +150,7 @@ npm run smoke       # jiti-loads the entry, verifies the factory shape
 > - 隐藏聊天区原生思考块请配合 pi 自带的 `hideThinkingBlock` 设置（推荐同开）；
 >   本扩展绝不改写用户设置。
 > - widget 只承载思考内容。原生工具渲染刻意不动——pi 没有官方 API 可以关掉它。
+
+## License
+
+Licensed under the [Apache 2.0-NC License](./LICENSE) (identifier: LicenseRef-Apache-2.0-NC; NC = No Claude, not Non-Commercial). Source-available, not OSI-approved open source. The license text comes from [try-works/apachenc](https://github.com/try-works/apachenc) with its optional automated-agent notice removed. Copyright 2026 fan56.
